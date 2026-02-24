@@ -21,7 +21,7 @@ int main() {
     if(jml_Akhir == jml_Awal) {
         printf("STATUS: LENGKAP");
     } else if (jml_Akhir<jml_Awal) {
-        printf("PERINGATAN: KURANG! Ada %d baju yang hilang/tertinggal.\n", jml_Awal - jml_Akhir);
+        printf("PERINGATAN! Ada %d baju yang hilang/tertinggal.\n", jml_Awal - jml_Akhir);
 
     return 0;
 }
