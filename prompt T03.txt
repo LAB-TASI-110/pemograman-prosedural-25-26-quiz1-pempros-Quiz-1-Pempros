@@ -1,0 +1,6 @@
+Prompt Gemini
+1. program yang dapat mengembangkan sistem operasi laundry di lingkungan kampus yang berasrama
+2. aku mau sistem operasional laundry nya itu yg diantar jemput oleh pihak laundry
+jadi sore ini diambil, besok sore sudah diantar kembali
+3. jdi klo di lingkungan kampus kami, laundry dilakukan sekali seminggu untuk tiap asrama di waktu yg berbeda, kami juga list laundry nya manual makai kertas
+jadi, buatkan dulu aku code untuk meningkatkan kualitas laundry kamiii

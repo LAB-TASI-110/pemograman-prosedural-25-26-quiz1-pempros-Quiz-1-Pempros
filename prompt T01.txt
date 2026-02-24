@@ -1,0 +1,7 @@
+Prompt GPT
+1. logika pada soal ini, dan bagaimana kita mengerjakannya secara bertahap
+2. dlm bahasa c
+
+Prompt Gemini
+1. logika untuk soal ini
+2. coba jelaskan bagaimanan kita daoat mengeksekusi soal ini secara bertahap
