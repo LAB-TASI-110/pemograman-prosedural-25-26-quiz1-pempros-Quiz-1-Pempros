@@ -1,0 +1,1 @@
+buat program bahasa c dan tidak menggubah intrusi sesuai dengan gambar dengan menggunakan array dan menggunakan indeks buat sama persis gak bisa jalan programm nya buat program bahasa c dan tidak menggubah intrusi sesuai dengan gambar dengan menggunakan array dan menggunakan indeks buat sama persis total data nya sesuai gambar gak keluar juga outputnya
