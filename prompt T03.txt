@@ -1,0 +1,14 @@
+gpt:
+1. Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del.
+tentang sistem pelaundryan del
+dimana mereka mereka di bagi menjadi 10 orang sekali menuci maksimal 100 loundry bag orang
+loundry bag yang perlu mereka bersihkan ada 1000 
+buatlh program yang menunjukkan kecepatan dan berapa banyak waktu serta pembagian orang yang di butuhkan
+buat dalam program bahasa C 
+
+
+2. Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del.
+tentang sistem pelaundryan del
+dimana mereka mereka di bagi menjadi 10 orang sekali menuci maksimal 100 loundry bag orang
+
+buatlah program yang dimana inputannya adalah jumlah loundry bag yang terkumpul dan output nya adalah berapa orang yang di butuhkan dan berapa lama
