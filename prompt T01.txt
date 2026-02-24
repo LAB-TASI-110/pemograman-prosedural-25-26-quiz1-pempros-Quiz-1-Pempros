@@ -1,0 +1,2 @@
+Buatlah program sesuai soal berikutBuatlah program sesuai soal berikut
+jadi di soal itu diminta kita unutuk membuat inputan menu yg di pesan oleh ucok dan butet, sesuai dengan porsi dan berat badan mereka?

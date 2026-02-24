@@ -1,0 +1,5 @@
+ Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del. buat sistem penjadwalan ambil loundry keasrama ataupun penjemputan loundry seminggu sekali. buatkan program dalam bahasanC
+kalo penjadwalan itu bisa dibuat jadi sebuah sistem program juga?
+hintnya, penjemputan loundry bag dari asrama itu di hari selasa dan pengantaran loundry itu di hari rabu
+aku tambahin juga, jumlah orang diasrama sekitar 120 orang. tetappakai bahasa C
+loundry bag diambil pada hari selasa sekitar jam 6 sore

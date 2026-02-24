@@ -1,0 +1,12 @@
+1. Data nilai siswa disimpan dalam sebuah rak fisik yang tersusun rapat. Perhatikan pola penyimpanan pada gambar di bawah ini untuk memahami bagaimana kelompok siswa dipisahkan. Input:
+Jumlah total data (N).
+Deret nilai (n1, n2, …, n).
+Kode kelompok siswa
+Tugas Buatlah program yang mampu menentukan total nilai hanya untuk kelompok yang diminta. polanya itu deret ( lebih ke aritmatika) karena selisih nilainya (-10), (+15) dan seterusnya
+2. Data nilai siswa disimpan dalam sebuah rak fisik yang tersusun rapat. Perhatikan pola penyimpanan pada gambar di bawah ini untuk memahami bagaimana kelompok siswa dipisahkan. Input:
+Jumlah total data (N).
+Deret nilai (n1, n2, …, n).
+Kode kelompok siswa
+Tugas Buatlah program yang mampu menentukan total nilai hanya untuk kelompok yang diminta. polanya itu deret ( lebih ke aritmatika) karena selisih nilainya (-10), (+15) dan seterusnya. buatlah dengan bahasa C
+3. Pakai array
+4. start nilainya dari 75, 65, 80, 70,.... dan urutan namanya juga
