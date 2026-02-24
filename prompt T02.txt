@@ -1,0 +1,5 @@
+buatlah program bahasa c dari kasus berikut : Data nilai siswa disimpan dalam sebuah rak fisik yang tersusun rapat. Perhatikan pola penyimpanan pada gambar di bawah ini untuk memahami bagaimana kelompok siswa dipisahkan. Input:
+1. Jumlah total data (N). 
+2. Deret nilai (n1, n2, …, n). 
+3. Kode kelompok siswa 
+Tugas Buatlah program yang mampu menentukan total nilai hanya untuk kelompok yang diminta. Tema kasusnya adalah tentang penjumlahan nilai siswa. Perhatikan pola urutan angkanya (ganjil/genap). Lalu buat penyesuaian nilai dan namanya. Gunakan array dan indeks. Dari kelompok tersebut harus ada penampilan bukti nama serta hasil nilainya, seperti gambar tersebut.Bagaimana jika semua nama yang digambar tersebut disatukan dan jika di run, urutan nama dan nilai mereka tetap sama, namun tidak mengubah penampilan bukti nama serta hasil nilainya dari gambar tadi. Buat input dan output sesuai dengan soal dan gambar tadi.
