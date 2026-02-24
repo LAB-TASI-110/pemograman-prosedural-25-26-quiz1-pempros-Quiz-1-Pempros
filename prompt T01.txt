@@ -1,0 +1,16 @@
+bantu saya membuat kode pemrograman
+bahasa c
+program kasir
+kasir utk toko, dimana sudah tersedia menu, harga, kupon
+kupun nya kalau belanja 100k dpt 5% diskon, 200k 10% diskon dan seterusnya
+ya sampe 25% diskon
+menunya ada 10 jenis 
+pada menu juga ada diberitahukan kodenya 
+jika ada 2 pengunjung, pesanan mereka yaitu 2:1
+jika usher menginput kode menu, lalu prosi pengunjung, maka program akan menampilkan sturk pada terminal dengan format yg akan dikirimkan
+menunya tetap 10 sama seperti yang sebelumnya
+udh dimasukkan kuponnya?
+menunya ini
+kuponnya ini
+kode menunya ini
+gabungkan semua, jgn lupaperbangingan prosi pengunjung tadi

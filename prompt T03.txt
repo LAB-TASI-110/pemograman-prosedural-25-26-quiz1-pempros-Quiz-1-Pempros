@@ -1,0 +1,20 @@
+//prompt dari chatgpt
+
+Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del
+contoh program dalam bahasa c
+sistem pembagian jam kerja di laundry del, apa yang dibutuhkan? 
+contoh program dalam bahasa c
+tampilan output jika usher menginput data?
+apakah kode yang sebelumnya menampilkan semua output ini?
+upgrade programnya
+ada kesalahan di bagian scanf(" %[^\n]", data[jumlah].nama);
+
+    printf("Posisi: ");
+    scanf(" %[^\n]", data[jumlah].posisi);
+  yang lebih simpel?
+  apakah tidak ada lanjutan tanda %?
+
+
+ //promt dari gemini 
+ Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del. sistem pembagian jam kerja para staf laundry it del
+   Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del. sistem pembagian jam kerja para staf laundry it del dalam bahasa c
