@@ -1,0 +1,144 @@
+chat gpt 
+
+Suatu hari yang cerah, dua mahasiswa IT Del, Ucok dan Butet, berangkat dari asrama Archimedes dan Nicola Tesla untuk makan malam bersama. Mereka merasa lapar setelah seharian penuh dengan tugas kuliah yang menumpuk. Sambil berjalan, mereka berbincang tentang tugas-tugas yang harus diselesaikan, namun perut yang keroncongan membuat mereka lebih fokus untuk mencari tempat makan yang bisa mengenyangkan dan tentunya ramah di kantong. "Eh, Butet, kita harus cari tempat makan yang nggak cuma murah, tapi juga jujur soal pembayaran. Jangan sampai kena tipu," ujar Ucok sambil melirik ke kiri-kanan. Butet mengangguk, setuju dengan usul temannya. "Iya, iya. Kita kan butuh makan, bukan drama!" Tiba-tiba, mereka berhenti di depan warung makan kecil yang terlihat sederhana namun mengundang perhatian. Pamflet yang terpampang di depan warung bertuliskan: "Transaksi Transparan dengan Sistem yang Aman". Mereka saling berpandangan sejenak sebelum memutuskan untuk masuk. Setibanya di dalam, suasana warung itu terasa hangat dan ramah. Di dinding, terdapat daftar menu yang menggoda selera. Berikut List makanan yang mereka lihat:
+
+
+
+Ucok dan Butet langsung memutuskan untuk memesan, namun mereka terkejut saat melihat ada kupon lebaran yang ditawarkan Mak Roby kepada para pengunjung.
+
+
+
+“Wah, kalau belanja 100 ribu dapet kupon biru, kalau 200 ribu dapet kupon kuning. Menarik juga nih,” kata Butet sambil menatap penuh minat. Ucok yang biasanya lebih santai langsung mengusulkan, “Ayo, kita pesan yang banyak biar dapet kupon warna-warni!” Mereka pun memesan makanan dengan porsi yang sesuai dengan perbandingan tubuh mereka.
+
+
+
+Setelah itu mereka memesan makanan dan minuman dimana Mak Roby memasukkan inputan kepada sistem berupa kode menu, beserta porsi dari Butet.
+
+
+
+Format Inputan berupa Kode menu di lanjut dengan Porsi Butet Perhatikan contoh berikut: Input
+
+NGS 
+[Porsi Butet]
+AP
+[Porsi Butet]
+GG
+[Porsi Butet]
+END
+
+Output Format ouput : tampilkan struk pada terminal dengan format berikut
+
+
+
+NB: Kamu dapat menekan Ctrl + Shift + V untuk melihat soal dengan gambar atau kamu dapat ctrl + Klik pada link gambar.
+
+ini aku berikan
+ gambar nya, dan disitu ada gambar perbandingan tubuh ucok dan butet. 
+
+ buatlah kode programnya menggunakan bahasa c
+
+ apakah kode ini sudah bisa menghitung berapa nanti yang harus dibayar ucok dan butuet?
+
+ aku menggunakan kode mu, tapi di outputnya harganya hanya 20, 35,. aku maunya ada rupiah seperti 15.000. mana yang kuperbaiki?
+
+ Gemini
+
+ #include <stdio.h>
+#include <string.h>
+
+int main() {
+
+    // Data menu
+    char kode_menu[10][5] = {"NGS","AP","SA","BU","MAP","GG","SAM","RD","IB","NUK"};
+    char nama_menu[10][30] = {
+        "Nasi Goreng Spesial",
+        "Ayam Penyet",
+        "Sate Ayam",
+        "Bakso Urat",
+        "Mie Ayam Pangsit",
+        "Gado-Gado",
+        "Soto Ayam",
+        "Rendang Daging",
+        "Ikan Bakar",
+        "Nasi Uduk Komplit"
+    };
+    int harga[10] = {15,20,25,18,15,15,17,25,35,20};
+
+    char kode[10];
+    int porsi_butet;
+
+    int total_semua = 0;
+
+    printf("Menu\t\t\tPorsi\tHarga\tTotal\n");
+    printf("===============================================\n");
+
+    while(1){
+        scanf("%s", kode);
+
+        if(strcmp(kode,"END")==0)
+            break;
+
+        scanf("%d",&porsi_butet);
+
+        // cari menu
+        int found = -1;
+        for(int i=0;i<10;i++){
+            if(strcmp(kode,kode_menu[i])==0){
+                found = i;
+                break;
+            }
+        }
+
+        if(found==-1) continue;
+
+        // hitung porsi total (Ucok 2x Butet)
+        int porsi_total = 3 * porsi_butet;
+
+        int subtotal = harga[found] * porsi_total;
+        total_semua += subtotal;
+
+        printf("%-22s\t%d\t%d\t%d\n",
+               nama_menu[found],
+               porsi_total,
+               harga[found],
+               subtotal);
+    }
+
+    printf("===============================================\n");
+
+    // menentukan diskon
+    float diskon_persen = 0;
+    char kupon[10] = "-";
+
+    if(total_semua >= 500){
+        diskon_persen = 0.25; strcpy(kupon,"Hitam");
+    }
+    else if(total_semua >= 400){
+        diskon_persen = 0.20; strcpy(kupon,"Hijau");
+    }
+    else if(total_semua >= 300){
+        diskon_persen = 0.15; strcpy(kupon,"Merah");
+    }
+    else if(total_semua >= 200){
+        diskon_persen = 0.10; strcpy(kupon,"Kuning");
+    }
+    else if(total_semua >= 100){
+        diskon_persen = 0.05; strcpy(kupon,"Biru");
+    }
+
+    int diskon = total_semua * diskon_persen;
+    int total_akhir = total_semua - diskon;
+
+    printf("Total Pembayaran\t: %d\n", total_semua);
+    printf("Diskon\t\t\t: %d\n", diskon);
+    printf("Total Akhir\t\t: %d\n", total_akhir);
+    printf("Kupon\t\t\t: %s\n", kupon);
+
+    return 0;
+}
+
+jadi, aku menggunakan kode ini tunktuk menyelesaikan sebuah masalah. 
+dan foto yang pertama yang aku kirim adalah output dari kode program yang diberi. menurut kamu apakah output nya  sudah sesuai dengan yang diminta di soal? foto kedua adalah hasil output kode programmnya
+inilah hasil outputnya, apakah ini sudah bisa digunakan?
+
+bagaimana mmebuat agar harga nya itu bernilai rupiah. misal  15.000
