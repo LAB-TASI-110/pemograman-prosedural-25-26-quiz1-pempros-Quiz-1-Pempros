@@ -1,0 +1,11 @@
+gemini:\
+1. Disini diberikan soal untuk membuat pemograman prosedural baha c dimana untuk penjumlahan nilai siswA,Jumlah total data (N).
+Deret nilai (n1, n2, …, n).
+Kode kelompok siswa 
+2.perhatikan deret nilainya,apa polanya lalu jumlah total data dan kode kelompoknya itu adalah polanya yohana 75,julius 65,indah 80,wilson 70 ini solusinya menggunakan array menggunakan index
+3.jadi yang di input itu 3 point tadi
+4.jadi apa pola deret nya dan kode kelompok
+5.tidak perlu ,hanya 3 point tadi Jumlah total data (N).
+Deret nilai (n1, n2, …, n).
+Kode kelompok siswa
+6. kode kelompok itu yang mana

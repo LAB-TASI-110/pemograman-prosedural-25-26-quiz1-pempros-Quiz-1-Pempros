@@ -1,0 +1,32 @@
+gemini:
+1.disini saya akan membuat sebuah code program dengan bahasa c dimana soal dari program tersebut membuat perhitungan harga pesanan makanan dimana ada 2 orang mahasiswa yang ingin makan dan perbandingan porsi makan mereka adalah 2:1,lalu jika pembelian mereka 100rb maka akan mendapat kupon biru yaitu diskon 5% dan jika 200rb mendapat kupon kuning 10% dan begitu seterusnya lalu mereka memesan makanan  memasukkan inputan kepada sistem berupa kode menu, beserta porsi dari Butet.
+Format Inputan berupa Kode menu di lanjut dengan Porsi Butet Perhatikan contoh berikut: Input
+NGS 
+[Porsi Butet]
+AP
+[Porsi Butet]
+GG
+[Porsi Butet]
+END
+coba berikan code nya serta langkah langkah nya agar saya paham
+2.nah jadi tadi diberikan berat badan ucok itu 100 kg dan butet 50 kg maka Mereka pun memesan makanan dengan porsi yang sesuai dengan perbandingan tubuh mereka.
+3.jadi untuk kode nya itu adalah nag,ap,sa,bu,map,gg,sam,rd,ib,nuk
+4.D:\sems 2\PEMPROS\quiz1-pempros-Theressiasimanjuntak>gcc T01.c -o o       
+T01.c:4:1: error: unknown type name 'nit'; did you mean 'int'?
+    4 | nit main () {
+      | ^~~
+ s     | int
+T01.c: In function 'main':
+T01.c:5:18: error: expected ';' before 'int'
+    5 |     char kode[10]
+      |                  ^
+      |                  ;
+    6 |     int porsiButet, porsiUcok;
+      |     ~~~
+T01.c:17:21: error: 'kode' undeclared (first use in this function)
+   17 |         scanf("%s", kode);
+      |                     ^~~~
+T01.c:17:21: note: each undeclared identifier is reported only once for each function it appears in kenapa pda saat di compile yang keluar itu ini
+5.D:\sems 2\PEMPROS\quiz1-pempros-Theressiasimanjuntak>gcc T01.c -o o       
+C:/mingw64/bin/../lib/gcc/x86_64-w64-mingw32/14.2.0/../../../../x86_64-w64-mingw32/bin/ld.exe: cannot open output file o.exe: Permission denied
+collect2.exe: error: ld returned 1 exit status

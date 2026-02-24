@@ -1,0 +1,4 @@
+1.Disini saya akan membuat sebuah sistem doperasional sehari hari di laundry it del,dimana program ini saya buat untuk memasukkan berapa jumlah pakaian yang akan di laundry dan juga apa aja yang akan dilaundry menggunakan jasa laundry inin misalhnya kemeja berwarna 5,kaos oblong 2,celanapa panjang 1, itu adalah inpuit misalnya,lalu untuk outputnya adalah jumlah baju atau celana yang akan di laundry  . program ini mnggunakan bahasa c 
+2.coba tambahkan dalam program ini aada bagian input note kepada petugas laundry misalnya pemberitahuan bahwa kemeja saya luntur,supaya ada perlakuan khusus atau terpisah
+3.bagaimana cara menginputnya satu satu
+4.mengapa struknya tidak keluar
