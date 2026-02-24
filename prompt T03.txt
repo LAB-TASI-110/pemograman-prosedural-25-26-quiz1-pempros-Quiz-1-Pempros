@@ -1,0 +1,8 @@
+tonglong bantu jelaskan alur logika for loop di program ini
+untuk menambahkan fitur 10 % bagian kodenya harus di taruh di mana ya
+kenapa kita lebih memakai struct buat nyimpan data laundry daripada cuman pakai variable buasa
+apa itu operator
+kenapa pakai foor loop untuk menginput data
+cara memperbaiki kita tau kode kita salah di bagain mananya kayak mana ya
+jadi kalau dia eror?
+inni kenapa eros

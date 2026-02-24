@@ -1,0 +1,6 @@
+penjelasan tentang array
+kayak mana cara buat loop for yang benar dan tepat
+kalau di soal ada kode kelompok biasanya itu maksudnya kita harus pakai operator persen?
+buat kan dlu struktur kerangka program c mulai dari include
+berikan contoh program kalau inputnya n=4
+jelaskan bedanya pakai  %d sam %f kaya mana
