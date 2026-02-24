@@ -1,0 +1,11 @@
+buat program untuk menentukan total nilai satu kelompok yang berisikan 4 orang
+lalu usher akan menginput jumlah total data (N). deret nilai, lali kode kelompok mahasiswa
+siswanya : yohana nilai 75, julius nilai 65, indah nilai 80, wilson nilai 70
+hapus rata-ratanya
+apakah ada derert tertntu pada nilai tersebut/
+bukannya kodenya 
+bukannya kodenya +5 tapi langkah 2?
+bukan, misalnya nilai 75 ke 80 dan 65 ke 70
+program yang mampu menentukan total nilai hanya untuk yang yang diminta, berarti ada spesifikasi khusus?
+buatkan
+program yang diberikan sudah menggunakan array?
