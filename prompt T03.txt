@@ -1,0 +1,1 @@
+Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del dalam bahasa c dengan struktur programnya tentang proses masukknya barang  terus gimana mengterminalkannya apa hasil inputnya

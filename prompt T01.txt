@@ -1,0 +1,42 @@
+membuat perhitungan yang harus di bayar mereka dan total yang mendapatkan diskon buat program dengan bahasa c Format Inputan berupa Kode menu di lanjut dengan Porsi Butet
+Perhatikan contoh berikut:
+**Input**
+
+```bash
+NGS 
+[Porsi Butet]
+AP
+[Porsi Butet]
+GG
+[Porsi Butet]
+END
+
+```
+
+**Output**
+Format ouput : tampilkan struk pada terminal dengan format berikut
+<p align="center">
+  <img src="image/output.jpeg" width="300">
+</p>
+ dan tidak mengubah instruksi 
+ membuat perhitungan yang harus di bayar mereka dan total yang mendapatkan diskon buat program dengan bahasa c Format Inputan berupa Kode menu di lanjut dengan Porsi Butet
+Perhatikan contoh berikut:
+**Input**
+
+```bash
+NGS 
+[Porsi Butet]
+AP
+[Porsi Butet]
+GG
+[Porsi Butet]
+END
+
+```
+
+**Output**
+Format ouput : tampilkan struk pada terminal dengan format berikut
+<p align="center">
+  <img src="image/output.jpeg" width="300">
+</p>
+ dan tidak mengubah instruksi apapun dan membuat dengan betul betul 
