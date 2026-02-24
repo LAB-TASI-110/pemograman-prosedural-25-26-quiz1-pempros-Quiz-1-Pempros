@@ -1,0 +1,3 @@
+Prompt Gemini
+1. tahapan dan penjelasan untuk soal ini
+2. codenya dalam bahasa c
