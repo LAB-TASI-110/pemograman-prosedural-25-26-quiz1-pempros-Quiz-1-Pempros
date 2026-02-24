@@ -1,0 +1,2 @@
+1. Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del. disini saya ingin menciptakan sebuah sistem dimana sistem nya adalah batas tiap loundry bag adalah 8kg sehingga bila melebihi 8kg akan dikembalikan kepemilik aslinya dan loundry loundry di Del itu beroperasi seperti tiap minggu cuman 1x cuci dan biaya untuk membayar uang loundry dengan cara tiap kg dikali 3 ribu dan batasnya adalah 8kg. buat program dalam bahasa c
+2. aku mau pembayaran melalui virtual account dan buat program apakah siswa tersebut sudah membayar atau belum
