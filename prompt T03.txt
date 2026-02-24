@@ -1,0 +1,4 @@
+Buatlah algoritma program dari suatu kegiatan di sebuah loundry keasramaan
+apa source sebelum memulai program di bahasa c?
+bagaimana kita tambahkan batas timbangan nya 7kg jika lebih loundrynya tidak diproses
+jika ditambahkan bagian pengecekan jumlah baju apakah sesuai dengan jumlah di awal?

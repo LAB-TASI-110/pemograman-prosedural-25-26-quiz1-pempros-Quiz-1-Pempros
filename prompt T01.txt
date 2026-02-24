@@ -1,0 +1,2 @@
+Buatlah suatu logika dasar untuk program yang meminta perhitungan harga makanan untuk 2 orang dengan perbandingan porsi orang pertama dengan orang kedua adalah 2 : 1 , jika total pembayarannya mencapai 100ribu akan mendapat diskon 5% dan jika pembayaran nya mencapai 200 ribu akan mendapat diskon 20%
+apa source sebelum memulai program di bahasa c?
