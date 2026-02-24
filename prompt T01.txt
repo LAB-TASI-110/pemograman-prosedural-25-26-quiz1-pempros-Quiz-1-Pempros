@@ -1,0 +1,7 @@
+ cara menghitung harga potongan diskon menggunakan vs code
+coba bantu menganalisis dan mengerjakan soal berikut, dan jelaskan dari mana aja. fyi, diskon itu berkelipatan sesuai dengan berat badan mereka, jadi ga cuma hanya memakai diskon kunung dan biru
+harus sesuai dengan output yg di harapkan ya
+kenapa di bagi 3?
+kan di situ sudah diberikan contoh inputnya, apakah sudah benar dengan ouput yang di hasilkan?
+itu menurut saya gini, kan katanya kalo belanja 100k dapat diskon biru, trs kalo belanja 200k dapat diskon kuning , itu menuru saya diskon laiinya adalah kelipatan dari diskon 100k dan 200k itu, pham ga?
+ya mereka intinya memesan makanan dengan berat tubuh mereka, pokonya sesuai kan lah biar fimana hasil inputan tersebut sama dengan hasil output yg di harapkan
