@@ -1,0 +1,4 @@
+GEMINI
+apa maksud dari kalimat (“Ayo, kita pesan yang banyak biar dapet kupon warna-warni!” Mereka pun memesan makanan dengan porsi yang sesuai dengan perbandingan tubuh mereka.)   
+library apa saja yang perlu dalam program ini?
+ lanjut bagaimana membuat awal program nhya

@@ -1,0 +1,4 @@
+sistem operasi apa saja yang ada dalam sebuah usaha laundry
+bagaimaan membuat logika sistem sortir untuk sebuah laundry dalam bahasa c
+tipe data string di c
+buatlah sebuah sistem sortir memisahkan berdasarkan warna dan jenis bahan dengan bahasa c
