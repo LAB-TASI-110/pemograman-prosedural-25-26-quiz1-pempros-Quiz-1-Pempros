@@ -1,0 +1,2 @@
+Buatlah algoritma dasar untuk sebuah program yang menentukan total nilai hanya untuk kelompok yang diminta yang nanti akan diminta inputan berupa jumlah data (N), deret nilainya (n1, n2, ..., n), dan kode kelompok siswanya
+apa source sebelum memulai program di bahasa c?
