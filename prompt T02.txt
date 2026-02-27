@@ -11,4 +11,4 @@ PROMPT 4
 saya mau dibuatkan code  yang berdasarkan nama bantu saya membuat codenya agar saya bisa langsung copy 
 ke visual studio code
 PROMPT 5
-menurut anda berdasarkan apa pengelompokan yang bagus dari gambar yang saya kirim tadi? satu aja jawabannya
+menurut anda berdasarkan apa pengelompokan yang bagus dari gambar 
