@@ -1,0 +1,9 @@
+PROMPT 1
+Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del.
+sebelum itu berikan kepada saya sistem apa yang bisa mendukung operasinal laundry d
+imana dapat membantu orang laundry itu sendiri dan konsumen
+PROMPT 2
+apakah bisa bantu saya membuat cprogram yang bisa melakukan transaksi dapat mengetahui 
+Status lalu ada daffar atau nama Pelanggan Laporan dan ada Stok barang yang dibutuhkan dilaundry
+PROMPT 3
+apakah code ini bisa langsung saya copy kevisual studio code? lalu tolong kasih tau saya contoh input dan auputnya
