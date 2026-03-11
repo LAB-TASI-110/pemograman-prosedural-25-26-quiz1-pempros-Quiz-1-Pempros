@@ -1,0 +1,9 @@
+gpt:
+buat lah sebuah program dengan bahasa c isi nya
+tentang ucok dan butet yang pergi mencari makan
+mereka akhirnya singgah di tempat makan
+pada tempat tersebut ada kupon, jika mereka menghabiskan uang 100 ribu, maka ada potongan harga  5% dengan warna hijau, kemudiann 200 ribu di beri potongan harga 10% berwarna kuning, selanjutnya 300 ribu d beri potonghan harga 15% dengan warna merah, selanjutya 400 ribu di beri diskon 20%  warna hijau, dan kemudian 500 ribu dengan diskon 25% dengan wrna hitam.
+mereka memesan makanan dengan porsi yang sebanding dengan tubuh mereka. ucok 100kg sedangkan butet 50kg.
+itu adalah menu menu di tempat makan tersebut
+di foto kedua ada beserta dengan harga nya
+buatlah program seperti contoh foto terakhir
