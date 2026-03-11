@@ -1,0 +1,4 @@
+GEMINI
+temukan pola dari gambar ini
+apa aja library yang dipelukan untuk membuat  program yang mampu menentukan total nilai hanya untuk kelompok yang diminta.
+bagaimaan cara membuat array di c
