@@ -1,0 +1,2 @@
+coba buat program bahasa c dimana program dapat menghitung total nilai hanya untuk  kelompok yang di minta 
+coba buat program ini, untuk menentukan kode kelompok siswa itu bisa pke array
