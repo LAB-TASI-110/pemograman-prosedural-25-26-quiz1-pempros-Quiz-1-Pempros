@@ -1,0 +1,15 @@
+gemini 
+
+input: jumlah total nilai data yang akan di cek nilainya, misal ada 3 data kemudian deret nilai, dimasukkan nilai nilai yg digambar, lalu kode kelompoknya. diswlesaikan apalah kita kira pola nya dari gambarnya itu, .
+bisa pakai array, pakai indeks.
+
+
+buat lah kode nya dalam bahasa c
+
+buat lah kode nya dalam bahasa c
+
+apakah kamu bisa jelasin satu satu, dan apakah outputnya itu nanti total dari kedua nilai tersebut? atau bisa hal yang lain?
+
+kenapa di bagian hasil ada dibawahnya total nilai kelompok %d adalah
+
+kenapa %d itu ditengah''?

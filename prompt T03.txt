@@ -1,0 +1,16 @@
+chat gpt
+
+Buatlah sebuah sistem yang dapat mendukung operasional sehari-hari di Laundry Del.
+
+aku akan jelaskan bagaimana sistem laundry di del. 
+jadi, laundry di del itu berjdwal. ada  banyak asrama di del, ada 6  kurang lebih asrama di del ini. jadi itu tidak sekali semua melaundry.  dibagi bagi per asrama. dan jam kedatangannya biasanya sore sekitar jam 6 an dan laundry nya akan di antar ke asrama besok sorenya. 
+aku mau buat kan kode program menggunakan  ahasa c yang dimana melalui program ini bisa kita terhubung dengan lanndry del. di sistem nya akan diebritahu jam berapa datang, jam berapa sampai, untuk menyampaikan keluhan pakaian yg sudah di laundry, dan apa saja yang dibutuhkan dlam sistem laundry del yang berasrama ini
+
+
+oh iya,  laundry del ini punya mobil khusus lundry. jadi tiap sore itu akan dijemput ke depan asrama dan jika sudah selesai akan diantar lagi ke depan asrama
+
+buatlah ulang kode programnya, karna sudah ada bberapa yang saya tambahin untuk hasil dari prgram nya ini
+
+bantu aku, di program ini apa saja ku input, dan nanti bagaimana output dari sistem ini
+
+aku coba run, aku pilih no 1 dan dibuat laundry berhasil di catat. nah aku pilih lagi no 3 dan disuruh masukkan nomor data, nomro data ini gimana?
