@@ -1,59 +1,59 @@
 #include <stdio.h>
-#include <string.h>
-
-/**
- * Program: Sistem Operasional Laundry Del
- * Fitur: Mencatat pelanggan, menghitung biaya berdasarkan berat, 
- * dan menampilkan laporan pendapatan harian.
- */
-
-struct Laundry {
-    char nama[50];
-    float berat;
-    int harga_per_kg;
-    int subtotal;
-};
 
 int main() {
-    int N, i;
-    struct Laundry data[100]; // Array untuk menampung data pelanggan
-    int total_pendapatan = 0;
-    char pilihan_paket;
+    char nama[50];
+    int pilihanTimbangan;
+    int pilihanLayanan;
+    float berat;
 
-    // --- INPUT DATA ---
-    // Mengambil jumlah data yang akan diproses
-    printf("Masukkan jumlah transaksi hari ini: ");
-    scanf("%d", &N);
+    printf("=== LAUNDRY IT DEL ===\n");
 
-    for (i = 0; i < N; i++) {
-        printf("\nTransaksi ke-%d\n", i + 1);
-        printf("Nama Pelanggan: ");
-        scanf("%s", data[i].nama);
-        
-        printf("Berat Cucian (kg): ");
-        scanf("%f", &data[i].berat);
+    // Input nama pelanggan
+    printf("Masukkan nama pelanggan: ");
+    scanf("%s", nama);
 
-        // Penentuan harga (Asumsi standar Laundry Del)
-        data[i].harga_per_kg = 7000; 
+    // Pilih timbangan
+    printf("\nPilih timbangan cucian:\n");
+    printf("1. 2 Kg\n");
+    printf("2. 3 Kg\n");
+    printf("3. 6 Kg\n");
+    printf("Pilihan: ");
+    scanf("%d", &pilihanTimbangan);
 
-        // --- PROSES PERHITUNGAN ---
-        data[i].subtotal = data[i].berat * data[i].harga_per_kg;
-        total_pendapatan += data[i].subtotal;
+    // Menentukan berat
+    if (pilihanTimbangan == 1) berat = 2;
+    else if (pilihanTimbangan == 2) berat = 3;
+    else if (pilihanTimbangan == 3) berat = 6;
+    else {
+        printf("Pilihan tidak valid!\n");
+        return 0;
     }
 
-    // --- OUTPUT STRUK / LAPORAN ---
-    // Format output menggunakan perataan agar membentuk tabel yang jelas
-    printf("\n==========================================================\n");
-    printf("                  LAPORAN HARIAN LAUNDRY DEL              \n");
-    printf("==========================================================\n");
-    printf("%-4s %-15s %-10s %-10s %-10s\n", "No", "Nama", "Berat", "Harga/kg", "Total");
-    printf("----------------------------------------------------------\n");
+    // Pilih layanan
+    printf("\nPilih jenis layanan:\n");
+    printf("1. Cuci Kering\n");
+    printf("2. Setrika\n");
+    printf("3. Express\n");
+    printf("Pilihan: ");
+    scanf("%d", &pilihanLayanan);
 
-    for (i = 0; i < N; i++) {
-        printf("%-4d %-15s %-10.1f %-10d %-10d\n", 
-                i + 1, 
-                data[i].nama, 
-                data[i].berat, 
-                data[i].harga_per_kg, 
-                data[i].subtotal);
+    // Output nota
+    printf("\n======= NOTA LAUNDRY =======\n");
+    printf("Nama Pelanggan : %s\n", nama);
+    printf("Berat Cucian   : %.0f Kg\n", berat);
+
+    if (pilihanLayanan == 1) {
+        printf("Layanan        : Cuci Kering\n");
+    } else if (pilihanLayanan == 2) {
+        printf("Layanan        : Setrika\n");
+    } else if (pilihanLayanan == 3) {
+        printf("Layanan        : Express\n");
+    } else {
+        printf("Layanan        : Tidak valid\n");
     }
+
+    printf("============================\n");
+    printf("Terima kasih telah menggunakan Laundry IT Del!\n");
+
+    return 0;
+}

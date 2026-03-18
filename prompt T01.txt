@@ -1,6 +1,2 @@
-1.struktur pembuatan awal program
-strktur pembuatan program yang benar
-apakah pemohraman ini sudah benar?
-ya
-buat dalam bentuk pemograman viscode dengan benar
-buat dengan singkat padat dan jelas
+tolong buatkan aku program bahasa c dengan mahasiswa it del ucok dan butet peegi ke warung yang murah dan ramah di kantong,dan di warung mak roby di bagian dindingnya ada daftar menu,berikut list makanannya, nasi goreng 15k, ayam penyet 20k sate ayam  25k bakso urat 18k mie ayam pangsit 15, gado2 15k, soto ayam 17k, rendang daginh, 25k, ikan  bakar 35k, dan nasi uduj kokmplit 20k, namun di lain teryata ada kupon yaitu kalau belanja 100k dapat kuupon berwarna biru,, kalau 200k daat kupon kuning,dan akhirnya pun mereka memesannya sesuai dengan perbandingan tubuh mereka ada yang di mana ucok 100kg dan butet 50kg, dan akhirrnya pun memereka memesan dan mak roby memasukkan inputannyya ke sistem berupa kode baru, seduai porsi butet dan ucok.inputannya, NGS [1] porsi butet, AP [1] , GG [1], END. dan nanti tampilkan hasil stuk pada terminal atau  outputnya , buat mengunakan bahasa c
+di bagian outputnya buat struuknya itu berisikan menu, porsi, harga nya sesuai dengan yang di minta nantiny, dan total pembayarannya

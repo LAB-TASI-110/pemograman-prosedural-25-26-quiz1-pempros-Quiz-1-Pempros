@@ -1,6 +1,1 @@
-penjelasan tentang array
-kayak mana cara buat loop for yang benar dan tepat
-kalau di soal ada kode kelompok biasanya itu maksudnya kita harus pakai operator persen?
-buat kan dlu struktur kerangka program c mulai dari include
-berikan contoh program kalau inputnya n=4
-jelaskan bedanya pakai  %d sam %f kaya mana
+tolong buatkan saya sebuah  kode program dengan penjumlahan nilai mahasiswa, dengan menetukan total nilai kelompok yaitu yohana nilainya 75, julius nilainya65, indah nilainya 80, wilson nilainya  70. dan berikan inputannya nanti yaitu jumlah total data kelompoknya, ke  2 deret nilai kelompoknya, dan ke 3 kode kelompok siswa  yang sesuai ku buat nanti sesuka hati.

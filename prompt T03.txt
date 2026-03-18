@@ -1,8 +1,2 @@
-tonglong bantu jelaskan alur logika for loop di program ini
-untuk menambahkan fitur 10 % bagian kodenya harus di taruh di mana ya
-kenapa kita lebih memakai struct buat nyimpan data laundry daripada cuman pakai variable buasa
-apa itu operator
-kenapa pakai foor loop untuk menginput data
-cara memperbaiki kita tau kode kita salah di bagain mananya kayak mana ya
-jadi kalau dia eror?
-inni kenapa eros
+operasional sehari hari di laundry itu apa saja?
+buatkan aku sebuh program bahasa c dengan operasional penerimaan cucian laundry di it del, seperti penerimaan pakaian mahasiswa it del, menimbang cucian atau pakaiannya, mencatat jenis layanan nya seperti cuci kering, di setrika , atau ekspres, dan memberikam nota//struk ke mahasiswa pelanggan laundry ot del. masukkan inputannya timbangan 1, 2kg, timbangan 2 3kg, timbangan 3,6 kg, can jenis layannanya. dan buat outptnya itu  notta atau stuk berisi nama penerima pakaian, timbangan cucian, dan jenis  layanan
