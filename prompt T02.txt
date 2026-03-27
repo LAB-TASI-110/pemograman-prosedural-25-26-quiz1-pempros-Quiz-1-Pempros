@@ -1,0 +1,1 @@
+tolong buatkan saya sebuah  kode program dengan penjumlahan nilai mahasiswa, dengan menetukan total nilai kelompok yaitu yohana nilainya 75, julius nilainya65, indah nilainya 80, wilson nilainya  70. dan berikan inputannya nanti yaitu jumlah total data kelompoknya, ke  2 deret nilai kelompoknya, dan ke 3 kode kelompok siswa  yang sesuai ku buat nanti sesuka hati.
